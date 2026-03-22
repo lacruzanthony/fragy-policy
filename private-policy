@@ -1,0 +1,26 @@
+PRIVACY POLICY FOR FRAGY
+Last Updated: February 7, 2026
+1. INFORMATION WE COLLECT
+Fragy collects minimal data to function:
+• Camera images: Sent to our server for real-time identification only, never retained
+• Generated images: Only when you choose to save share cards to your device
+2. HOW WE USE INFORMATION
+• Perfume images are sent to our identification server (fragy-api.fly.dev) and processed in real-time
+• We do not store or retain user-uploaded images on our servers
+• No user accounts or personal identifiers are collected
+3. PERMISSIONS
+• Camera: Required to scan perfume bottles
+• Internet: Required to identify perfumes and fetch details  
+• Storage: Only used when you save share cards to your gallery
+• Microphone: Technically declared (camera plugin requirement) but explicitly disabled
+4. THIRD-PARTY SERVICES
+• Google Fonts: Typography loaded from Google servers (may log IP addresses)
+• Device Gallery: Accessed only when you explicitly save images
+5. DATA RETENTION
+User-uploaded images are processed immediately and not retained. Product images in our database are sourced separately and do not contain user data.
+6. CHILDREN'S PRIVACY
+Fragy does not knowingly collect data from children under 13.
+7. CHANGES
+We may update this policy. Changes will be posted here.
+8. CONTACT
+For privacy questions: fragy.app@gmail.com
